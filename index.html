@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MAISON — Thoughtful cuisine, beautiful moments and an unforgettable dining experience.">
+  <title>MAISON — The Art of Dining</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement">
+    <span>AN EXPERIENCE WORTH SLOWING DOWN FOR</span>
+    <span>OPEN TUESDAY — SUNDAY · 12 PM — 11 PM</span>
+  </div>
+
+  <header class="navbar">
+    <a href="#home" class="logo">MAISON<span>.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#story">Our Story</a>
+      <a href="#menu">The Menu</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#reservation" class="nav-reserve">RESERVE A TABLE <span>↗</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow light-eyebrow">
+          <span></span> A PLACE TO GATHER · A REASON TO STAY
+        </p>
+
+        <h1>Where every<br>meal tells a <em>story.</em></h1>
+
+        <p class="hero-description">
+          Thoughtfully crafted cuisine, beautiful moments,
+          and an experience designed to be remembered.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#menu" class="button button-light">DISCOVER OUR MENU <span>↗</span></a>
+          <a href="#story" class="hero-link">OUR PHILOSOPHY <span>↓</span></a>
+        </div>
+      </div>
+
+      <div class="hero-bottom">
+        <span>01 / THE MAISON EXPERIENCE</span>
+        <span>AMBALA · INDIA</span>
+      </div>
+
+      <div class="hero-side-note">GOOD FOOD. GOOD COMPANY. GOOD TIMES.</div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro section-space">
+      <p class="eyebrow">A LITTLE SOMETHING DIFFERENT</p>
+      <h2>Good food brings us together.<br><em>Great moments stay forever.</em></h2>
+      <p class="intro-copy">
+        At MAISON, dining is more than what is on your plate.
+        It is the conversations, the atmosphere, the little details
+        and the moments that make an ordinary evening extraordinary.
+      </p>
+      <div class="intro-mark">M.</div>
+    </section>
+
+    <!-- STORY -->
+    <section class="story" id="story">
+      <div class="story-photo">
+        <img
+          src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1100&q=85"
+          alt="Warm and inviting restaurant dining space"
+          loading="lazy">
+        <div class="photo-caption">THE BEAUTY IS IN THE DETAILS.</div>
+      </div>
+
+      <div class="story-copy">
+        <p class="eyebrow">OUR PHILOSOPHY</p>
+        <h2>Made with passion.<br>Served with <em>purpose.</em></h2>
+
+        <p>
+          Inspired by the beauty of slow living, MAISON brings
+          together seasonal ingredients, thoughtful cooking
+          and genuine hospitality.
+        </p>
+
+        <p>
+          We believe the best meals are never rushed.
+          Every plate has a purpose, every ingredient has a story,
+          and every guest has a place at our table.
+        </p>
+
+        <a href="#experience" class="underlined-link">GET TO KNOW US <span>↗</span></a>
+
+        <div class="story-signature">The MAISON Philosophy</div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu-section section-space" id="menu">
+      <div class="section-top">
+        <div>
+          <p class="eyebrow">SOMETHING FOR EVERY CRAVING</p>
+          <h2>A taste of <em>MAISON.</em></h2>
+        </div>
+        <p class="section-description">
+          Thoughtfully selected flavours, made with care
+          and served with a little love.
+        </p>
+      </div>
+
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+        <button class="menu-tab active" data-category="starters">Starters</button>
+        <button class="menu-tab" data-category="mains">Main Course</button>
+        <button class="menu-tab" data-category="desserts">Desserts</button>
+        <button class="menu-tab" data-category="drinks">Drinks</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+
+      <p class="menu-footnote">
+        * Our menu is a sample concept. Items and prices are illustrative.
+      </p>
+    </section>
+
+    <!-- SIGNATURE BANNER -->
+    <section class="signature" id="experience">
+      <div class="signature-image"></div>
+      <div class="signature-content">
+        <p class="eyebrow light-eyebrow">NOT JUST A MEAL</p>
+        <h2>Come for the food.<br><em>Stay for the feeling.</em></h2>
+        <p>
+          A thoughtfully set table, a beautiful plate
+          and a little more time for the people who matter.
+        </p>
+        <a href="#reservation" class="button button-light">PLAN YOUR VISIT <span>↗</span></a>
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="highlights section-space">
+      <div class="highlight-heading">
+        <p class="eyebrow">THE LITTLE THINGS MATTER</p>
+        <h2>Thoughtful in every <em>way.</em></h2>
+      </div>
+
+      <div class="highlight-grid">
+        <article class="highlight-card">
+          <span class="highlight-number">01</span>
+          <div class="highlight-icon">✳</div>
+          <h3>Seasonal Ingredients</h3>
+          <p>Fresh inspiration, thoughtfully chosen ingredients and flavours that feel just right.</p>
+        </article>
+
+        <article class="highlight-card">
+          <span class="highlight-number">02</span>
+          <div class="highlight-icon">⌂</div>
+          <h3>Beautiful Spaces</h3>
+          <p>A warm, welcoming setting where every corner invites you to stay a little longer.</p>
+        </article>
+
+        <article class="highlight-card">
+          <span class="highlight-number">03</span>
+          <div class="highlight-icon">♡</div>
+          <h3>Genuine Hospitality</h3>
+          <p>Thoughtful service, meaningful conversations and a place that feels like yours.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- RESERVATION -->
+    <section class="reservation" id="reservation">
+      <div class="reservation-image">
+        <img
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85"
+          alt="Elegant restaurant table setting"
+          loading="lazy">
+      </div>
+
+      <div class="reservation-content">
+        <p class="eyebrow">YOUR TABLE IS WAITING</p>
+        <h2>Make it a <em>moment.</em></h2>
+        <p class="reservation-intro">
+          Whether it is a quiet dinner or a special celebration,
+          we would love to have you.
+        </p>
+
+        <form id="reservationForm" class="reservation-form">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="guestName">YOUR NAME</label>
+              <input type="text" id="guestName" placeholder="Full name" required>
+            </div>
+            <div class="form-field">
+              <label for="guestEmail">EMAIL ADDRESS</label>
+              <input type="email" id="guestEmail" placeholder="Your email" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="guestDate">DATE</label>
+              <input type="date" id="guestDate" required>
+            </div>
+            <div class="form-field">
+              <label for="guestTime">PREFERRED TIME</label>
+              <select id="guestTime" required>
+                <option value="">Choose a time</option>
+                <option>12:00 PM</option>
+                <option>1:00 PM</option>
+                <option>2:00 PM</option>
+                <option>6:00 PM</option>
+                <option>7:00 PM</option>
+                <option>8:00 PM</option>
+                <option>9:00 PM</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="guestCount">NUMBER OF GUESTS</label>
+            <select id="guestCount" required>
+              <option value="">Select number of guests</option>
+              <option value="1">1 Guest</option>
+              <option value="2">2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5 Guests</option>
+              <option value="6">6 Guests</option>
+            </select>
+          </div>
+
+          <button type="submit" class="button button-dark">
+            REQUEST A TABLE <span>↗</span>
+          </button>
+
+          <p class="form-message" id="reservationMessage" aria-live="polite"></p>
+          <p class="form-disclaimer">DEMO RESERVATION FORM · NO BOOKING IS ACTUALLY SENT</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- CONTACT STRIP -->
+    <section class="visit-strip">
+      <div>
+        <p class="eyebrow">COME FIND US</p>
+        <h2>There is a place<br>for you at our <em>table.</em></h2>
+      </div>
+      <div class="visit-details">
+        <div>
+          <span>LOCATION</span>
+          <p>Ambala, Haryana, India</p>
+        </div>
+        <div>
+          <span>OPENING HOURS</span>
+          <p>Tuesday – Sunday<br>12:00 PM – 11:00 PM</p>
+        </div>
+        <a href="#reservation" class="underlined-link">PLAN YOUR VISIT ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="#home" class="footer-logo">MAISON<span>.</span></a>
+        <p>Beautiful food. Meaningful moments.<br>A little place to call your own.</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>EXPLORE</h4>
+        <a href="#story">Our Story</a>
+        <a href="#menu">The Menu</a>
+        <a href="#experience">Our Experience</a>
+        <a href="#reservation">Reservations</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>VISIT</h4>
+        <p>Ambala, Haryana<br>India</p>
+        <p>Tuesday – Sunday<br>12 PM – 11 PM</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>GET IN TOUCH</h4>
+        <a href="mailto:hello@maison.example">Email Us ↗</a>
+        <a href="#home">Instagram ↗</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> MAISON. ALL RIGHTS RESERVED.</span>
+      <a href="#home">BACK TO TOP ↑</a>
+      <span>MADE FOR THE LOVE OF GOOD FOOD.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
